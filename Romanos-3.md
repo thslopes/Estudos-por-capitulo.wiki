@@ -8,4 +8,4 @@
 
 26. A justificação se dá pela Fé em Jesus
 
-30. Sem distinção
+30. A salvação é para todos. 
